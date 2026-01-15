@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="3" failed="0" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-15T11:16:07 IST" name="Cucumber Parallel Suite" finished-at="2026-01-15T11:16:35 IST" duration-ms="27773">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.LoginFeatureRunner@158da8e]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.CreateAccountFeatureRunner@158d2680]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-01-15T11:16:07 IST" name="Create Account Feature" finished-at="2026-01-15T11:16:19 IST" duration-ms="12137">
+      <class name="Runner.CreateAccountFeatureRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:Runner.CreateAccountFeatureRunner@158d2680]" started-at="2026-01-15T11:16:07 IST" name="setUpClass" finished-at="2026-01-15T11:16:08 IST" duration-ms="980" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@22555ebf]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.CreateAccountFeatureRunner@158d2680]" started-at="2026-01-15T11:16:08 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-15T11:16:17 IST" duration-ms="8841" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Create An Account"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Verify create an Account"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:Runner.CreateAccountFeatureRunner@158d2680]" started-at="2026-01-15T11:16:17 IST" name="tearDownClass" finished-at="2026-01-15T11:16:19 IST" duration-ms="2268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- Runner.CreateAccountFeatureRunner -->
+    </test> <!-- Create Account Feature -->
+    <test started-at="2026-01-15T11:16:07 IST" name="Login Feature" finished-at="2026-01-15T11:16:35 IST" duration-ms="27773">
+      <class name="Runner.LoginFeatureRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:Runner.LoginFeatureRunner@158da8e]" started-at="2026-01-15T11:16:07 IST" name="setUpClass" finished-at="2026-01-15T11:16:08 IST" duration-ms="981" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@292b08d6]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.LoginFeatureRunner@158da8e]" started-at="2026-01-15T11:16:08 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-15T11:16:17 IST" duration-ms="8831" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login page title"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login page feature"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.LoginFeatureRunner@158da8e]" started-at="2026-01-15T11:16:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-15T11:16:18 IST" duration-ms="1015" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Forgot password link"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login page feature"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Skipping this scenario as it is tagged @SkipExecution]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Skipping this scenario as it is tagged @SkipExecution
+at AppHooks.ApplicationHooks.skip_scenario(ApplicationHooks.java:45)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.LoginFeatureRunner@158da8e]" started-at="2026-01-15T11:16:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-15T11:16:34 IST" duration-ms="15659" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login with correct cradentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login page feature"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:Runner.LoginFeatureRunner@158da8e]" started-at="2026-01-15T11:16:34 IST" name="tearDownClass" finished-at="2026-01-15T11:16:35 IST" duration-ms="1240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- Runner.LoginFeatureRunner -->
+    </test> <!-- Login Feature -->
+  </suite> <!-- Cucumber Parallel Suite -->
+</testng-results>
